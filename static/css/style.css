@@ -43,7 +43,7 @@ header nav .search-bar input {
 }
 
 header nav .search-bar button {
-    width: 11%;
+    width: 10%;
     cursor: pointer;
 }
 
@@ -113,13 +113,23 @@ main .create .create-form .cont-all-buttons .button-submit {
     background-color: #910f0f;
 }
 
-main .feed {
+main .main-feed {
+    display: contents;
+    justify-content: space-between;
+    max-width: 100%;
+}
+
+main .feed-center {
     border-left: 1px #5e5e5e solid;
     border-right: 1px #5e5e5e solid;
     height: auto;
-    width: 1200px;
+    width: 50%;
     justify-content: center;
     display: flex;
     padding: 20px;
     padding-top: 40px;
+}
+
+main .main-feed .feed-left, .feed-rigth {
+    width: 25%;
 }
