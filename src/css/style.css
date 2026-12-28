@@ -1,7 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+
 * {
     margin: 0;
     padding: 0;
     color: #fff;
+    font-family: "Source Sans 3", sans-serif;
 }
     
 header {
@@ -18,6 +22,7 @@ header nav {
 header nav h1 a {
     color: #fff;
     text-decoration: none;
+    font-family: 'Poppins', sans-serif;
 }
 
 header nav .search-bar {
@@ -65,18 +70,49 @@ main {
     display: flex;
     align-content: center;
     justify-content: space-around;
-
 }
 
 main .create .create-form {
     width: 900px;
     height: 500px;
+    line-height: 2rem;
+    margin-top: 70px;
+}
+
+main .create .create-form input, textarea {
+    width: 100%;
+    height: 40px;
+    padding: 5px;
+    background-color: #202020;
+    border: none;
+    border-radius: 10px;
+}
+
+main .create .create-form textarea {
+    height: 150px;
+}
+
+main .create .create-form .cont-all-buttons {
+    display: flex;
+    justify-content: space-between;
+}
+
+main .create .create-form .cont-all-buttons button {
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 10px;
+    &:hover {
+        background-color: #202020;
+    }
+}
+
+main .create .create-form .cont-all-buttons .button-submit {
+    background-color: #910f0f;
 }
 
 main .feed {
     border-left: 1px #5e5e5e solid;
     border-right: 1px #5e5e5e solid;
-    border-bottom: 1px #5e5e5e dashed;
     height: auto;
     width: 1200px;
     justify-content: center;

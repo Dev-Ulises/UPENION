@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es-MX">
 <head>
-    <title>UpeNion</title>
+    <title>Upenion</title>
     <link rel="icon" href="img/UPENION.png">
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -27,16 +27,18 @@
     <main>
         <div class="create">
             <form action="" class="create-form">
-                <label for="">Titulo:</label>
-                <input type="text" name="title-create" id="t-c" required>
-                <label for="">Descripcion (opcional):</label>
-                <textarea name="text-area-create" id="t-a-c"></textarea>
-                <div class="cont-button-extra">
-                    <button type="button">Borradores</button>
-                </div>
-                <div class="cont-buttons">
-                    <button type="button">Guardar Borrador</button>
-                    <button type="submit">Publicar</button>
+                <label for="">Título:</label>
+                <input type="text" name="title-create" id="t-c" onpaste="return false" placeholder="Escribe un título" required>
+                <label for="">Descripción (opcional):</label>
+                <textarea name="text-area-create" id="t-a-c" placeholder="Escribe aquí" onpaste="return false"></textarea>
+                <div class="cont-all-buttons">
+                    <div class="cont-button-extra">
+                        <button type="button">Borradores</button>
+                    </div>
+                    <div class="cont-buttons">
+                        <button type="button">Guardar Borrador</button>
+                        <button type="submit" class="button-submit">Publicar</button>
+                    </div>
                 </div>
             </form>
         </div>
