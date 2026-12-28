@@ -131,13 +131,19 @@ main .feed-center {
 
 main .main-feed .feed-left {
     width: 200px;
-    padding: 10px;
-    padding-left: 20px;
-    line-height: 3rem;
+    padding: 5px;
+    line-height: 2.5rem;
     padding-top: 20px;
 }
 
 main .main-feed .feed-left .btns-main-feed-left button {
-    padding: 5px;
+    padding: 10px 20px;
     cursor: pointer;
+    width: 100%;
+    font-size: medium;
+    text-align: justify;
+    border-radius: 10px;
+    &:hover {
+        background-color: #202020;
+    }
 }
