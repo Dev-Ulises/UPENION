@@ -116,20 +116,28 @@ main .create .create-form .cont-all-buttons .button-submit {
 main .main-feed {
     display: contents;
     justify-content: space-between;
-    max-width: 100%;
+    max-width: 500px;
 }
 
 main .feed-center {
     border-left: 1px #5e5e5e solid;
-    border-right: 1px #5e5e5e solid;
     height: auto;
-    width: 50%;
+    width: 100%;
     justify-content: center;
     display: flex;
     padding: 20px;
     padding-top: 40px;
 }
 
-main .main-feed .feed-left, .feed-rigth {
-    width: 25%;
+main .main-feed .feed-left {
+    width: 200px;
+    padding: 10px;
+    padding-left: 20px;
+    line-height: 3rem;
+    padding-top: 20px;
+}
+
+main .main-feed .feed-left .btns-main-feed-left button {
+    padding: 5px;
+    cursor: pointer;
 }
