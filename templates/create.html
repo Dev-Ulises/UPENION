@@ -26,18 +26,18 @@
     </header>
     <main>
         <div class="create">
-            <form action="" class="create-form">
-                <label for="">Título:</label>
-                <input type="text" name="title-create" id="t-c" onpaste="return false" placeholder="Escribe un título" required>
-                <label for="">Descripción (opcional):</label>
-                <textarea name="text-area-create" id="t-a-c" placeholder="Escribe aquí" onpaste="return false"></textarea>
+            <form class="create-form">
+                <label for="title-create">Título:</label>
+                <input type="text" name="title-create" id="title-create" onpaste="return false" maxlength="150" placeholder="Escribe un título" required>
+                <label for="text-area-create">Descripción (opcional):</label>
+                <textarea name="text-area-create" id="text-area-create" placeholder="Escribe aquí" maxlength="1000" onpaste="return false"></textarea>
                 <div class="cont-all-buttons">
                     <div class="cont-button-extra">
-                        <button type="button">Borradores</button>
+                        <button type="button" id="drafts-btn">Borradores</button>
                     </div>
                     <div class="cont-buttons">
-                        <button type="button">Guardar Borrador</button>
-                        <button type="submit" class="button-submit">Publicar</button>
+                        <button type="button" id="save-draft-btn">Guardar Borrador</button>
+                        <button type="submit" class="button-submit" id="post-btn">Publicar</button>
                     </div>
                 </div>
             </form>

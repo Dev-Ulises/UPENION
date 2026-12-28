@@ -75,7 +75,6 @@ main {
 main .create .create-form {
     width: 900px;
     height: 500px;
-    line-height: 2rem;
     margin-top: 70px;
 }
 
@@ -86,6 +85,10 @@ main .create .create-form input, textarea {
     background-color: #202020;
     border: none;
     border-radius: 10px;
+}
+
+main .create .create-form label {
+    line-height: 3rem;
 }
 
 main .create .create-form textarea {
@@ -118,4 +121,5 @@ main .feed {
     justify-content: center;
     display: flex;
     padding: 20px;
+    padding-top: 40px;
 }
