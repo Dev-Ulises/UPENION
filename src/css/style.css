@@ -1,10 +1,10 @@
 * {
     margin: 0;
     padding: 0;
+    color: #fff;
 }
-
+    
 header {
-    background-color: #131313;
     padding: 20px;
     border-bottom: 1px #5e5e5e solid;
 }
@@ -20,6 +20,66 @@ header nav h1 a {
     text-decoration: none;
 }
 
+header nav .search-bar {
+    background-color: #202020;
+    max-width: 900px;
+    padding: 3px;
+    width: 20%;
+    height: 25px;
+    align-content: center;
+    border-radius: 10px;
+}
+
+header nav .search-bar input {
+    width: 88%;
+    &:focus {
+        outline: none;
+    }
+}
+
+header nav .search-bar button {
+    width: 11%;
+    cursor: pointer;
+}
+
+header nav form input, button {
+    background-color: transparent;
+    border: none;
+}
+
+header nav .actions button {
+    text-decoration: none;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 10px;
+    &:hover {
+        background-color: #202020;
+    }
+}
+
 body {
     background-color: #131313;
+}
+
+main {
+    display: flex;
+    align-content: center;
+    justify-content: space-around;
+
+}
+
+main .create .create-form {
+    width: 900px;
+    height: 500px;
+}
+
+main .feed {
+    border-left: 1px #5e5e5e solid;
+    border-right: 1px #5e5e5e solid;
+    border-bottom: 1px #5e5e5e dashed;
+    height: auto;
+    width: 1200px;
+    justify-content: center;
+    display: flex;
+    padding: 20px;
 }
