@@ -9,6 +9,3 @@ def inicio():
 @app.route("/crear")
 def crear():
     return render_template("create.html")
-
-if __name__ == "__main__":
-    app.run(debug=True)
