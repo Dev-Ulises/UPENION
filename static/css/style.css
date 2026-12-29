@@ -25,6 +25,10 @@ header nav h1 a {
     font-family: 'Poppins', sans-serif;
 }
 
+header nav .copyright {
+    color: #5e5e5e;
+}
+
 header nav .search-bar {
     background-color: #202020;
     max-width: 900px;
@@ -116,11 +120,9 @@ main .create .create-form .cont-all-buttons .button-submit {
 main .main-feed {
     display: contents;
     justify-content: space-between;
-    max-width: 500px;
 }
 
-main .feed-center {
-    border-left: 1px #5e5e5e solid;
+main .main-feed .feed-center {
     height: auto;
     width: 100%;
     justify-content: center;
@@ -129,7 +131,14 @@ main .feed-center {
     padding-top: 40px;
 }
 
+main .main-feed .feed-center .post-cont {
+    border-bottom: 1px #5e5e5e solid;
+    padding: 20px;
+    width: 700px;
+}
+
 main .main-feed .feed-left {
+    border-right: 1px #5e5e5e solid;
     width: 200px;
     padding: 5px;
     line-height: 2.5rem;

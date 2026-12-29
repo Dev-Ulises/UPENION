@@ -10,6 +10,7 @@
         <nav>
             <div class="site-title">
                 <h1><a href="index.html">upenion</a></h1>
+                <p class="copyright">© 2026. Todos los derechos reservados</p>
             </div>
             <div class="search-bar">
                 <form action="">
@@ -25,22 +26,35 @@
         </nav>
     </header>
     <main>
-        <div class="create">
-            <form class="create-form">
-                <label for="title-create">Título:</label>
-                <input type="text" name="title-create" id="title-create" onpaste="return false" maxlength="150" placeholder="Escribe un título" required>
-                <label for="text-area-create">Descripción (opcional):</label>
-                <textarea name="text-area-create" id="text-area-create" placeholder="Escribe aquí" maxlength="1000" onpaste="return false"></textarea>
-                <div class="cont-all-buttons">
-                    <div class="cont-button-extra">
-                        <button type="button" id="drafts-btn">Borradores</button>
-                    </div>
-                    <div class="cont-buttons">
-                        <button type="button" id="save-draft-btn">Guardar Borrador</button>
-                        <button type="submit" class="button-submit" id="post-btn">Publicar</button>
-                    </div>
+        <div class="main-feed">
+            <section class="feed-left" id="menu-bar">
+                <div class="btns-main-feed-left">
+                    <button type="button">Menu</button>
+                    <a href="index.html"><button type="button">Inicio</button></a>
+                    <a href="about.html"><button type="button">Acerca de upenion</button></a>
+                    <a href="about.html"><button type="button">Reglas</button></a>
+                    <a href="about.html"><button type="button">Contribuir</button></a>
                 </div>
-            </form>
+            </section>
+            <section class="feed-center">
+                <div class="create">
+                    <form class="create-form">
+                        <label for="title-create">Título:</label>
+                        <input type="text" name="title-create" id="title-create" onpaste="return false" maxlength="150" placeholder="Escribe un título" required>
+                        <label for="text-area-create">Descripción (opcional):</label>
+                        <textarea name="text-area-create" id="text-area-create" placeholder="Escribe aquí" maxlength="1000" onpaste="return false"></textarea>
+                        <div class="cont-all-buttons">
+                            <div class="cont-button-extra">
+                                <button type="button" id="drafts-btn">Borradores</button>
+                            </div>
+                            <div class="cont-buttons">
+                                <button type="button" id="save-draft-btn">Guardar Borrador</button>
+                                <button type="submit" class="button-submit" id="post-btn">Publicar</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </section>
         </div>
     </main>
 </body>
